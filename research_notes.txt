@@ -1,0 +1,18 @@
+ Password Security Research Notes
+
+  Common Password Attacks
+1. Brute Force: Trying all possible combinations.
+2. Dictionary Attack: Using a precompiled list of common passwords.
+3. Phishing: Tricking a user into revealing their password.
+
+ Why Password Length Matters
+ Longer passwords increase the number of possible combinations, making brute-force attacks much slower.
+
+ Multi-Factor Authentication (MFA)
+ Adds an extra layer of security by requiring an additional verification method.
+
+ Password Managers
+ Tools that store and generate complex passwords securely.
+
+ Passphrases
+ Using a random sequence of words or a long sentence as a password.
